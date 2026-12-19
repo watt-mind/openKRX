@@ -14,6 +14,15 @@ and such a change is recorded here explicitly.
 
 ## [Unreleased]
 
+No changes since the alpha candidate.
+
+## [0.1.0-alpha.1] - 2026-12-18
+
+This is an experimental pre-release. Independent KRX conformance and
+interoperability have not been established. Structural checks do not verify
+signatures or establish service acceptance. See the [release limitations](docs/releasing.md#gate-1-stated-plainly)
+and [extraction risks](SECURITY.md#residual-risks-of-the-output-layer).
+
 ### Added
 
 - **Unit tests for the CLI's mutation survivors.** The component walk in
